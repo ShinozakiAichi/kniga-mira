@@ -36,12 +36,13 @@
     "repelStrength": 0,
     "linkStrength": 0,
     "linkDistance": 150,
+    "scale": 0.32423332021846335,
     "close": true
   },
   "camera": {
-    "scale": 1,
-    "x": 0,
-    "y": 0
+    "scale": 0.5694148928667597,
+    "x": -123.9,
+    "y": -21
   },
   "positions": {
     "32 Места/Академия.md": [

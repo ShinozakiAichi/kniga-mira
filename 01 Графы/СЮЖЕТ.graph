@@ -29,12 +29,13 @@
     "repelStrength": 0,
     "linkStrength": 0,
     "linkDistance": 150,
+    "scale": 0.5694148928667597,
     "close": true
   },
   "camera": {
-    "scale": 1,
-    "x": 0,
-    "y": 0
+    "scale": 0.5694148928667597,
+    "x": -101.1,
+    "y": 14.8
   },
   "positions": {
     "04 События/Гибель Акиры и Иуды.md": [

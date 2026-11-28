@@ -29,12 +29,13 @@
     "repelStrength": 0,
     "linkStrength": 0,
     "linkDistance": 150,
+    "scale": 0.5694148928667596,
     "close": true
   },
   "camera": {
-    "scale": 1,
-    "x": 0,
-    "y": 0
+    "scale": 0.5694148928667596,
+    "x": 48.6,
+    "y": 6.6
   },
   "positions": {
     "30 Персонажи/Акира.md": [
