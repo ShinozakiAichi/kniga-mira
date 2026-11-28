@@ -3,13 +3,13 @@
 		{"id":"6","type":"file","file":"30 Персонажи/Грета.md","x":0,"y":600,"width":300,"height":160,"color":"2"},
 		{"id":"8","type":"file","file":"30 Персонажи/Адам.md","x":0,"y":900,"width":300,"height":180,"color":"2"},
 		{"id":"1","type":"file","file":"30 Персонажи/Иуда.md","x":380,"y":-720,"width":300,"height":180,"color":"2"},
-		{"id":"2","type":"file","file":"30 Персонажи/Анастейша Крипке.md","x":1040,"y":-370,"width":300,"height":180,"color":"2"},
-		{"id":"7","type":"file","file":"30 Персонажи/Хироки.md","x":800,"y":600,"width":300,"height":180,"color":"2"},
-		{"id":"5","type":"file","file":"30 Персонажи/Кайнан.md","x":890,"y":120,"width":300,"height":180,"color":"2"},
-		{"id":"4","type":"file","file":"30 Персонажи/Джек.md","x":1760,"y":-370,"width":300,"height":180,"color":"2"},
-		{"id":"9","type":"file","file":"30 Персонажи/Ева.md","x":650,"y":900,"width":300,"height":180,"color":"2"},
 		{"id":"3","type":"file","file":"30 Персонажи/Алистер Кроули.md","x":80,"y":120,"width":300,"height":180,"color":"2"},
-		{"id":"0","type":"file","file":"30 Персонажи/Акира.md","x":-680,"y":-280,"width":300,"height":180,"color":"2"}
+		{"id":"0","type":"file","file":"30 Персонажи/Акира.md","x":-680,"y":-280,"width":300,"height":180,"color":"2"},
+		{"id":"9","type":"file","file":"30 Персонажи/Ева.md","x":1040,"y":900,"width":300,"height":180,"color":"2"},
+		{"id":"7","type":"file","file":"30 Персонажи/Хироки.md","x":1190,"y":600,"width":300,"height":180,"color":"2"},
+		{"id":"5","type":"file","file":"30 Персонажи/Кайнан.md","x":1340,"y":120,"width":300,"height":180,"color":"2"},
+		{"id":"2","type":"file","file":"30 Персонажи/Анастейша Крипке.md","x":1340,"y":-720,"width":300,"height":180,"color":"2"},
+		{"id":"4","type":"file","file":"30 Персонажи/Джек.md","x":2120,"y":-720,"width":300,"height":180,"color":"2"}
 	],
 	"edges":[
 		{"id":"e0-1","fromNode":"0","fromSide":"right","toNode":"1","toSide":"left","toEnd":"none","label":"доверие → конфликт"},
