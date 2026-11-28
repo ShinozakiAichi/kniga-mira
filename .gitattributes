@@ -2,6 +2,7 @@
 *.md text eol=lf
 *.json text eol=lf
 *.graph text eol=lf
+*.graph filter=book-graph
 *.canvas text eol=lf
 *.css text eol=lf
 *.ps1 text eol=crlf

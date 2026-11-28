@@ -1,0 +1,9 @@
+{
+  "id": "book-sync",
+  "name": "Синхронизация книги",
+  "version": "1.0.0",
+  "minAppVersion": "1.13.0",
+  "description": "Общие настройки синхронизации, проверка графов и безопасное обновление открытых Canvas.",
+  "author": "Book vault",
+  "isDesktopOnly": true
+}

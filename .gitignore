@@ -21,12 +21,15 @@ Thumbs.db
 !.obsidian/snippets/
 !.obsidian/plugins/
 .obsidian/plugins/*
+!.obsidian/plugins/book-sync/
 !.obsidian/plugins/dataview/
 !.obsidian/plugins/folder-notes/
 !.obsidian/plugins/iconic/
 !.obsidian/plugins/supercharged-links-obsidian/
 !.obsidian/plugins/obsidian-style-settings/
 .obsidian/plugins/*/*
+!.obsidian/plugins/book-sync/main.js
+!.obsidian/plugins/book-sync/manifest.json
 !.obsidian/plugins/dataview/data.json
 !.obsidian/plugins/folder-notes/data.json
 !.obsidian/plugins/iconic/data.json
