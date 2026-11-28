@@ -29,8 +29,8 @@ function Install-BookGit($Asset) {
     if ((Get-AuthenticodeSignature -LiteralPath $exe).Status -ne 'Valid') { throw 'Цифровая подпись Git не подтверждена. Установка остановлена.' }
     Write-Host 'Загрузка проверена. Устанавливаю Git для текущего пользователя...'
     $target = Join-Path $env:LOCALAPPDATA 'Programs\Git'
-    $args = @('/VERYSILENT','/NORESTART','/NOCANCEL','/SP-', ('/DIR="' + $target + '"'), '/o:PathOption=Cmd','/o:UseCredentialManager=Enabled', ('/LOG="' + (Join-Path $work 'install.log') + '"'))
-    $process = Start-Process -FilePath $exe -ArgumentList $args -WindowStyle Hidden -Wait -PassThru
+    $installerArgs = @('/VERYSILENT','/NORESTART','/NOCANCEL','/SP-', ('/DIR="' + $target + '"'), '/o:PathOption=Cmd','/o:UseCredentialManager=Enabled', ('/LOG="' + (Join-Path $work 'install.log') + '"'))
+    $process = Start-Process -FilePath $exe -ArgumentList $installerArgs -WindowStyle Hidden -Wait -PassThru
     if ($process.ExitCode -notin @(0,3010)) { throw "Git не установился. Код: $($process.ExitCode). Журнал: $work\install.log" }
     $env:Path = (Join-Path $target 'cmd') + ';' + $env:Path
 }
@@ -78,8 +78,7 @@ function Prepare-BookRepository($Git, $Vault) {
     foreach ($pair in @(@('user.name','chuahiii'),@('user.email','362313976+chuahiii@users.noreply.github.com'),@('credential.helper','manager'),@('credential.https://github.com.username','chuahiii'),@('pull.rebase','true'),@('rebase.autoStash','true'),@('core.longpaths','true'))) {
         $null = Invoke-BookGit $Git @('-C',$Vault,'config',$pair[0],$pair[1]) 'Не удалось сохранить настройки Git.'
     }
-    $null = Invoke-BookGit $Git @('-C',$Vault,'config','--replace-all','credential.https://github.com.helper','') 'Не удалось настроить вход GitHub.'
-    $null = Invoke-BookGit $Git @('-C',$Vault,'config','--add','credential.https://github.com.helper','manager') 'Не удалось настроить вход GitHub.'
+    $null = Invoke-BookGit $Git @('-C',$Vault,'config','--replace-all','credential.https://github.com.helper','manager') 'Не удалось настроить вход GitHub.'
     $null = Invoke-BookGit $Git @('-C',$Vault,'push','--dry-run','origin','HEAD:main') 'Право записи не подтверждено. Примите приглашение и войдите как chuahiii. Если удалённая база новее локальной, сначала получите обновления через Git: Pull.'
     Write-Host 'Право записи подтверждено. Проверка ничего не отправляла.'
 }
