@@ -9,7 +9,7 @@
     "showAttachments": false,
     "hideUnresolved": true,
     "showOrphans": true,
-    "collapse-color-groups": true,
+    "collapse-color-groups": false,
     "colorGroups": [
       {
         "query": "path:\"32 Места\"",
@@ -26,16 +26,17 @@
         }
       }
     ],
-    "collapse-display": true,
+    "collapse-display": false,
     "showArrow": false,
     "textFadeMultiplier": -3,
     "nodeSizeMultiplier": 1.05,
     "lineSizeMultiplier": 0.7,
-    "collapse-forces": true,
+    "collapse-forces": false,
     "centerStrength": 0,
     "repelStrength": 0,
     "linkStrength": 0,
     "linkDistance": 150,
+<<<<<<< HEAD
     "scale": 0.32423332021846335,
     "close": true
   },
@@ -43,6 +44,15 @@
     "scale": 0.5694148928667597,
     "x": -123.9,
     "y": -21
+=======
+    "scale": 0.7132754626224413,
+    "close": true
+  },
+  "camera": {
+    "scale": 0.5087618855792582,
+    "x": 500,
+    "y": -222.7
+>>>>>>> 0f9e1fc (Обновление базы: 2026-11-28 15:38:31)
   },
   "positions": {
     "32 Места/Академия.md": [
