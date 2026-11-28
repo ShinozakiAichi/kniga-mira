@@ -1,0 +1,25 @@
+{
+	"nodes":[
+		{"id":"0","type":"file","file":"30 Персонажи/Акира.md","x":0,"y":0,"width":300,"height":180,"color":"2"},
+		{"id":"1","type":"file","file":"30 Персонажи/Иуда.md","x":420,"y":0,"width":300,"height":180,"color":"2"},
+		{"id":"2","type":"file","file":"30 Персонажи/Анастейша Крипке.md","x":840,"y":0,"width":300,"height":180,"color":"2"},
+		{"id":"3","type":"file","file":"30 Персонажи/Алистер Кроули.md","x":0,"y":300,"width":300,"height":180,"color":"2"},
+		{"id":"4","type":"file","file":"30 Персонажи/Джек.md","x":840,"y":300,"width":300,"height":180,"color":"2"},
+		{"id":"5","type":"file","file":"30 Персонажи/Кайнан.md","x":840,"y":600,"width":300,"height":180,"color":"2"},
+		{"id":"6","type":"file","file":"30 Персонажи/Грета.md","x":0,"y":600,"width":300,"height":160,"color":"2"},
+		{"id":"7","type":"file","file":"30 Персонажи/Хироки.md","x":420,"y":600,"width":300,"height":180,"color":"2"},
+		{"id":"8","type":"file","file":"30 Персонажи/Адам.md","x":0,"y":900,"width":300,"height":180,"color":"2"},
+		{"id":"9","type":"file","file":"30 Персонажи/Ева.md","x":420,"y":900,"width":300,"height":180,"color":"2"}
+	],
+	"edges":[
+		{"id":"e0-1","fromNode":"0","fromSide":"right","toNode":"1","toSide":"left","toEnd":"none","label":"доверие → конфликт"},
+		{"id":"e0-2","fromNode":"0","fromSide":"right","toNode":"2","toSide":"left","toEnd":"none","label":"выбранные сёстры"},
+		{"id":"e0-3","fromNode":"0","fromSide":"right","toNode":"3","toSide":"left","toEnd":"none","label":"родство; степень спорна"},
+		{"id":"e2-4","fromNode":"2","fromSide":"right","toNode":"4","toSide":"left","toEnd":"none","label":"близость и утрата"},
+		{"id":"e5-2","fromNode":"5","fromSide":"right","toNode":"2","toSide":"left","toEnd":"none","label":"отец по раскрытию сюжета"},
+		{"id":"e6-7","fromNode":"6","fromSide":"right","toNode":"7","toSide":"left","toEnd":"none","label":"школьная связь и забота"},
+		{"id":"e8-9","fromNode":"8","fromSide":"right","toNode":"9","toSide":"left","toEnd":"none","label":"скрытая связь"},
+		{"id":"e0-8","fromNode":"0","fromSide":"right","toNode":"8","toSide":"left","toEnd":"none","label":"отношения → разрыв"},
+		{"id":"e1-9","fromNode":"1","fromSide":"right","toNode":"9","toSide":"left","toEnd":"none","label":"отношения → разрыв"}
+	]
+}

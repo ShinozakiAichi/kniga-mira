@@ -1,0 +1,76 @@
+{
+  "format": "graphs-plus",
+  "version": 1,
+  "mode": "vault",
+  "options": {
+    "collapse-filter": true,
+    "search": "(path:\"32 Места/Академия.md\" OR path:\"32 Места/Музыкальный класс.md\" OR path:\"32 Места/Крыша Академии.md\" OR path:\"32 Места/Водопад и пещера.md\" OR path:\"32 Места/Деревня за водопадом.md\" OR path:\"34 Предметы/Железная дверь.md\" OR path:\"32 Места/Лагерь племени.md\")",
+    "showTags": false,
+    "showAttachments": false,
+    "hideUnresolved": true,
+    "showOrphans": true,
+    "collapse-color-groups": true,
+    "colorGroups": [
+      {
+        "query": "path:\"32 Места\"",
+        "color": {
+          "a": 1,
+          "rgb": 7588272
+        }
+      },
+      {
+        "query": "path:\"34 Предметы\"",
+        "color": {
+          "a": 1,
+          "rgb": 15712375
+        }
+      }
+    ],
+    "collapse-display": true,
+    "showArrow": false,
+    "textFadeMultiplier": -3,
+    "nodeSizeMultiplier": 1.05,
+    "lineSizeMultiplier": 0.7,
+    "collapse-forces": true,
+    "centerStrength": 0,
+    "repelStrength": 0,
+    "linkStrength": 0,
+    "linkDistance": 150,
+    "close": true
+  },
+  "camera": {
+    "scale": 1,
+    "x": 0,
+    "y": 0
+  },
+  "positions": {
+    "32 Места/Академия.md": [
+      -400,
+      -170
+    ],
+    "32 Места/Водопад и пещера.md": [
+      100,
+      -220
+    ],
+    "32 Места/Деревня за водопадом.md": [
+      460,
+      -80
+    ],
+    "32 Места/Крыша Академии.md": [
+      -250,
+      170
+    ],
+    "32 Места/Лагерь племени.md": [
+      100,
+      220
+    ],
+    "32 Места/Музыкальный класс.md": [
+      -550,
+      170
+    ],
+    "34 Предметы/Железная дверь.md": [
+      460,
+      220
+    ]
+  }
+}

@@ -1,0 +1,133 @@
+/* @settings
+name: Книга — цвета разделов
+id: book-vault
+settings:
+  - id: book-color-00
+    title: 00 Навигация
+    type: variable-color
+    format: hex
+    default: "#b7c9db"
+  - id: book-color-01
+    title: 01 Графы
+    type: variable-color
+    format: hex
+    default: "#b7c9db"
+  - id: book-color-02
+    title: 02 Главы
+    type: variable-color
+    format: hex
+    default: "#79b8ff"
+  - id: book-color-04
+    title: 04 События
+    type: variable-color
+    format: hex
+    default: "#f2ad66"
+  - id: book-color-06
+    title: 06 Отношения
+    type: variable-color
+    format: hex
+    default: "#ef90b7"
+  - id: book-color-08
+    title: 08 Темы
+    type: variable-color
+    format: hex
+    default: "#b7c9db"
+  - id: book-color-10
+    title: 10 Магия
+    type: variable-color
+    format: hex
+    default: "#4fc9bb"
+  - id: book-color-20
+    title: 20 Бездна
+    type: variable-color
+    format: hex
+    default: "#ad85f5"
+  - id: book-color-30
+    title: 30 Персонажи
+    type: variable-color
+    format: hex
+    default: "#f1a76b"
+  - id: book-color-32
+    title: 32 Места
+    type: variable-color
+    format: hex
+    default: "#58afa8"
+  - id: book-color-34
+    title: 34 Предметы
+    type: variable-color
+    format: hex
+    default: "#ffcf66"
+  - id: book-color-36
+    title: 36 Мир и общество
+    type: variable-color
+    format: hex
+    default: "#8cbd87"
+  - id: book-color-40
+    title: 40 Сверка
+    type: variable-color
+    format: hex
+    default: "#ed8585"
+  - id: book-color-50
+    title: 50 Книга
+    type: variable-color
+    format: hex
+    default: "#e9c66e"
+  - id: book-color-90
+    title: 90 Источники
+    type: variable-color
+    format: hex
+    default: "#929ca8"
+  - id: book-color-99
+    title: 99 Шаблоны
+    type: variable-color
+    format: hex
+    default: "#929ca8"
+*/
+body { --book-color-00: #b7c9db; }
+.nav-folder-title[data-path="00 Навигация"] .nav-folder-title-content { color: var(--book-color-00); font-weight: 650; }
+.nav-file-title[data-path^="00 Навигация/"] .nav-file-title-content, [data-link-path^="00 Навигация/"] { color: var(--book-color-00) !important; }
+body { --book-color-01: #b7c9db; }
+.nav-folder-title[data-path="01 Графы"] .nav-folder-title-content { color: var(--book-color-01); font-weight: 650; }
+.nav-file-title[data-path^="01 Графы/"] .nav-file-title-content, [data-link-path^="01 Графы/"] { color: var(--book-color-01) !important; }
+body { --book-color-02: #79b8ff; }
+.nav-folder-title[data-path="02 Главы"] .nav-folder-title-content { color: var(--book-color-02); font-weight: 650; }
+.nav-file-title[data-path^="02 Главы/"] .nav-file-title-content, [data-link-path^="02 Главы/"] { color: var(--book-color-02) !important; }
+body { --book-color-04: #f2ad66; }
+.nav-folder-title[data-path="04 События"] .nav-folder-title-content { color: var(--book-color-04); font-weight: 650; }
+.nav-file-title[data-path^="04 События/"] .nav-file-title-content, [data-link-path^="04 События/"] { color: var(--book-color-04) !important; }
+body { --book-color-06: #ef90b7; }
+.nav-folder-title[data-path="06 Отношения"] .nav-folder-title-content { color: var(--book-color-06); font-weight: 650; }
+.nav-file-title[data-path^="06 Отношения/"] .nav-file-title-content, [data-link-path^="06 Отношения/"] { color: var(--book-color-06) !important; }
+body { --book-color-08: #b7c9db; }
+.nav-folder-title[data-path="08 Темы"] .nav-folder-title-content { color: var(--book-color-08); font-weight: 650; }
+.nav-file-title[data-path^="08 Темы/"] .nav-file-title-content, [data-link-path^="08 Темы/"] { color: var(--book-color-08) !important; }
+body { --book-color-10: #4fc9bb; }
+.nav-folder-title[data-path="10 Магия"] .nav-folder-title-content { color: var(--book-color-10); font-weight: 650; }
+.nav-file-title[data-path^="10 Магия/"] .nav-file-title-content, [data-link-path^="10 Магия/"] { color: var(--book-color-10) !important; }
+body { --book-color-20: #ad85f5; }
+.nav-folder-title[data-path="20 Бездна"] .nav-folder-title-content { color: var(--book-color-20); font-weight: 650; }
+.nav-file-title[data-path^="20 Бездна/"] .nav-file-title-content, [data-link-path^="20 Бездна/"] { color: var(--book-color-20) !important; }
+body { --book-color-30: #f1a76b; }
+.nav-folder-title[data-path="30 Персонажи"] .nav-folder-title-content { color: var(--book-color-30); font-weight: 650; }
+.nav-file-title[data-path^="30 Персонажи/"] .nav-file-title-content, [data-link-path^="30 Персонажи/"] { color: var(--book-color-30) !important; }
+body { --book-color-32: #58afa8; }
+.nav-folder-title[data-path="32 Места"] .nav-folder-title-content { color: var(--book-color-32); font-weight: 650; }
+.nav-file-title[data-path^="32 Места/"] .nav-file-title-content, [data-link-path^="32 Места/"] { color: var(--book-color-32) !important; }
+body { --book-color-34: #ffcf66; }
+.nav-folder-title[data-path="34 Предметы"] .nav-folder-title-content { color: var(--book-color-34); font-weight: 650; }
+.nav-file-title[data-path^="34 Предметы/"] .nav-file-title-content, [data-link-path^="34 Предметы/"] { color: var(--book-color-34) !important; }
+body { --book-color-36: #8cbd87; }
+.nav-folder-title[data-path="36 Мир и общество"] .nav-folder-title-content { color: var(--book-color-36); font-weight: 650; }
+.nav-file-title[data-path^="36 Мир и общество/"] .nav-file-title-content, [data-link-path^="36 Мир и общество/"] { color: var(--book-color-36) !important; }
+body { --book-color-40: #ed8585; }
+.nav-folder-title[data-path="40 Сверка"] .nav-folder-title-content { color: var(--book-color-40); font-weight: 650; }
+.nav-file-title[data-path^="40 Сверка/"] .nav-file-title-content, [data-link-path^="40 Сверка/"] { color: var(--book-color-40) !important; }
+body { --book-color-50: #e9c66e; }
+.nav-folder-title[data-path="50 Книга"] .nav-folder-title-content { color: var(--book-color-50); font-weight: 650; }
+.nav-file-title[data-path^="50 Книга/"] .nav-file-title-content, [data-link-path^="50 Книга/"] { color: var(--book-color-50) !important; }
+body { --book-color-90: #929ca8; }
+.nav-folder-title[data-path="90 Источники"] .nav-folder-title-content { color: var(--book-color-90); font-weight: 650; }
+.nav-file-title[data-path^="90 Источники/"] .nav-file-title-content, [data-link-path^="90 Источники/"] { color: var(--book-color-90) !important; }
+body { --book-color-99: #929ca8; }
+.nav-folder-title[data-path="99 Шаблоны"] .nav-folder-title-content { color: var(--book-color-99); font-weight: 650; }
+.nav-file-title[data-path^="99 Шаблоны/"] .nav-file-title-content, [data-link-path^="99 Шаблоны/"] { color: var(--book-color-99) !important; }

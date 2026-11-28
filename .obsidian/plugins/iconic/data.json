@@ -1,0 +1,815 @@
+{
+  "biggerIcons": "mobile",
+  "clickableIcons": "desktop",
+  "showAllFileIcons": false,
+  "showAllFolderIcons": true,
+  "minimalFolderIcons": false,
+  "showMarkdownTabIcons": true,
+  "showTitleIcons": true,
+  "showTagPillIcons": false,
+  "showMenuActions": true,
+  "showSuggestionIcons": false,
+  "showQuickSwitcherIcons": true,
+  "showMoveFileIcons": true,
+  "showItemName": "desktop",
+  "useSearchKeywords": "on",
+  "maxSearchResults": 100,
+  "colorPicker1": "list",
+  "colorPicker2": "rgb",
+  "uncolorHover": false,
+  "uncolorDrag": false,
+  "uncolorSelect": false,
+  "uncolorQuick": false,
+  "maxBackups": 2,
+  "dialogState": {
+    "iconMode": true,
+    "emojiMode": false,
+    "rulePage": "file"
+  },
+  "appIcons": {},
+  "tabIcons": {},
+  "fileIcons": {
+    "00 Навигация": {
+      "icon": "lucide-compass",
+      "color": "#b7c9db"
+    },
+    "00 Навигация/Источники и правила.md": {
+      "icon": "lucide-compass",
+      "color": "#b7c9db"
+    },
+    "00 Навигация/КНИГА АВТОРА.md": {
+      "icon": "lucide-compass",
+      "color": "#b7c9db"
+    },
+    "00 Навигация/Карта магии.md": {
+      "icon": "lucide-compass",
+      "color": "#b7c9db"
+    },
+    "00 Навигация/Каталог.md": {
+      "icon": "lucide-compass",
+      "color": "#b7c9db"
+    },
+    "00 Навигация/Начать здесь.md": {
+      "icon": "lucide-compass",
+      "color": "#b7c9db"
+    },
+    "00 Навигация/Несколько графов.md": {
+      "icon": "lucide-compass",
+      "color": "#b7c9db"
+    },
+    "00 Навигация/Плагины и работа с базой.md": {
+      "icon": "lucide-compass",
+      "color": "#b7c9db"
+    },
+    "01 Графы": {
+      "icon": "lucide-network",
+      "color": "#b7c9db"
+    },
+    "02 Главы": {
+      "icon": "lucide-book-open",
+      "color": "#79b8ff"
+    },
+    "02 Главы/02 Главы.md": {
+      "icon": "lucide-book-open",
+      "color": "#79b8ff"
+    },
+    "02 Главы/Введение — Прибытие в Академию.md": {
+      "icon": "lucide-book-open",
+      "color": "#79b8ff"
+    },
+    "02 Главы/Глава 01 — Шёпот дождя и белые молнии.md": {
+      "icon": "lucide-book-open",
+      "color": "#79b8ff"
+    },
+    "02 Главы/Глава 02 — Сны, рожденные огнем.md": {
+      "icon": "lucide-book-open",
+      "color": "#79b8ff"
+    },
+    "02 Главы/Глава 03 — Учёба и сближение.md": {
+      "icon": "lucide-book-open",
+      "color": "#79b8ff"
+    },
+    "02 Главы/Глава 04 — Трещины, которые срастаются.md": {
+      "icon": "lucide-book-open",
+      "color": "#79b8ff"
+    },
+    "02 Главы/Глава 05 — Профессор, который не любит свет.md": {
+      "icon": "lucide-book-open",
+      "color": "#79b8ff"
+    },
+    "02 Главы/Глава 06 — Начало семьи.md": {
+      "icon": "lucide-book-open",
+      "color": "#79b8ff"
+    },
+    "02 Главы/Глава 07 — Побег из клетки.md": {
+      "icon": "lucide-book-open",
+      "color": "#79b8ff"
+    },
+    "02 Главы/Глава 08 — Под серебряной стеной воды.md": {
+      "icon": "lucide-book-open",
+      "color": "#79b8ff"
+    },
+    "02 Главы/Глава 09 — Цена синего пламени.md": {
+      "icon": "lucide-book-open",
+      "color": "#79b8ff"
+    },
+    "02 Главы/Глава 10 — Дом которого нет.md": {
+      "icon": "lucide-book-open",
+      "color": "#79b8ff"
+    },
+    "02 Главы/Глава 11 — Следы на песке.md": {
+      "icon": "lucide-book-open",
+      "color": "#79b8ff"
+    },
+    "02 Главы/Глава 12 — Лицо из прошлого.md": {
+      "icon": "lucide-book-open",
+      "color": "#79b8ff"
+    },
+    "02 Главы/Глава 13 — Шаг в неизвестность.md": {
+      "icon": "lucide-book-open",
+      "color": "#79b8ff"
+    },
+    "02 Главы/Глава 14 — Кровавый счёт.md": {
+      "icon": "lucide-book-open",
+      "color": "#79b8ff"
+    },
+    "02 Главы/Глава 15 — Дом с железной дверью.md": {
+      "icon": "lucide-book-open",
+      "color": "#79b8ff"
+    },
+    "02 Главы/Глава 16 — Сожженные мосты.md": {
+      "icon": "lucide-book-open",
+      "color": "#79b8ff"
+    },
+    "02 Главы/Глава 17 — И пусть горит в груди огонь.md": {
+      "icon": "lucide-book-open",
+      "color": "#79b8ff"
+    },
+    "02 Главы/Глава 18 — Жизнь продолжается.md": {
+      "icon": "lucide-book-open",
+      "color": "#79b8ff"
+    },
+    "02 Главы/Глава 19 — Последняя ошибка.md": {
+      "icon": "lucide-book-open",
+      "color": "#79b8ff"
+    },
+    "02 Главы/Глава 20 — Тот, кто ждал у костра.md": {
+      "icon": "lucide-book-open",
+      "color": "#79b8ff"
+    },
+    "02 Главы/Глава 21 — Тишина после петли.md": {
+      "icon": "lucide-book-open",
+      "color": "#79b8ff"
+    },
+    "02 Главы/Глава 22 — В комнате, где пахнет мятой.md": {
+      "icon": "lucide-book-open",
+      "color": "#79b8ff"
+    },
+    "02 Главы/Глава 23 — Пусть идет дождь.md": {
+      "icon": "lucide-book-open",
+      "color": "#79b8ff"
+    },
+    "02 Главы/Продолжение — Введение.md": {
+      "icon": "lucide-book-open",
+      "color": "#79b8ff"
+    },
+    "02 Главы/Продолжение — Глава 1.md": {
+      "icon": "lucide-book-open",
+      "color": "#79b8ff"
+    },
+    "02 Главы/Продолжение — Глава 2.md": {
+      "icon": "lucide-book-open",
+      "color": "#79b8ff"
+    },
+    "02 Главы/Продолжение — Глава 3.md": {
+      "icon": "lucide-book-open",
+      "color": "#79b8ff"
+    },
+    "04 События": {
+      "icon": "lucide-route",
+      "color": "#f2ad66"
+    },
+    "04 События/04 События.md": {
+      "icon": "lucide-route",
+      "color": "#f2ad66"
+    },
+    "04 События/Гибель Акиры и Иуды.md": {
+      "icon": "lucide-route",
+      "color": "#f2ad66"
+    },
+    "04 События/Гибель Греты и Хироки.md": {
+      "icon": "lucide-route",
+      "color": "#f2ad66"
+    },
+    "04 События/Гибель Джека.md": {
+      "icon": "lucide-route",
+      "color": "#f2ad66"
+    },
+    "04 События/День здоровья.md": {
+      "icon": "lucide-route",
+      "color": "#f2ad66"
+    },
+    "04 События/Казнь Стеши и гибель Луки.md": {
+      "icon": "lucide-route",
+      "color": "#f2ad66"
+    },
+    "04 События/Отдых и планы фестиваля.md": {
+      "icon": "lucide-route",
+      "color": "#f2ad66"
+    },
+    "04 События/Первый поход к водопаду.md": {
+      "icon": "lucide-route",
+      "color": "#f2ad66"
+    },
+    "04 События/Побег из плена.md": {
+      "icon": "lucide-route",
+      "color": "#f2ad66"
+    },
+    "04 События/Поход Кроули.md": {
+      "icon": "lucide-route",
+      "color": "#f2ad66"
+    },
+    "04 События/Поход Стеши и Кроули.md": {
+      "icon": "lucide-route",
+      "color": "#f2ad66"
+    },
+    "04 События/Прошлое Акиры.md": {
+      "icon": "lucide-route",
+      "color": "#f2ad66"
+    },
+    "04 События/Прошлое Иуды.md": {
+      "icon": "lucide-route",
+      "color": "#f2ad66"
+    },
+    "04 События/Разоблачение Евы и Адама.md": {
+      "icon": "lucide-route",
+      "color": "#f2ad66"
+    },
+    "04 События/Ритуал трёх зеркал.md": {
+      "icon": "lucide-route",
+      "color": "#f2ad66"
+    },
+    "04 События/Сокрытие гибели друзей.md": {
+      "icon": "lucide-route",
+      "color": "#f2ad66"
+    },
+    "04 События/Ссора и помощь после плена.md": {
+      "icon": "lucide-route",
+      "color": "#f2ad66"
+    },
+    "04 События/Третья экспедиция и гибель Рейна.md": {
+      "icon": "lucide-route",
+      "color": "#f2ad66"
+    },
+    "04 События/Узнавание Киры и Ала.md": {
+      "icon": "lucide-route",
+      "color": "#f2ad66"
+    },
+    "04 События/Учебные испытания.md": {
+      "icon": "lucide-route",
+      "color": "#f2ad66"
+    },
+    "06 Отношения": {
+      "icon": "lucide-heart-handshake",
+      "color": "#ef90b7"
+    },
+    "06 Отношения/06 Отношения.md": {
+      "icon": "lucide-heart-handshake",
+      "color": "#ef90b7"
+    },
+    "06 Отношения/Адам и Ева.md": {
+      "icon": "lucide-heart-handshake",
+      "color": "#ef90b7"
+    },
+    "06 Отношения/Акира и Адам.md": {
+      "icon": "lucide-heart-handshake",
+      "color": "#ef90b7"
+    },
+    "06 Отношения/Акира и Иуда.md": {
+      "icon": "lucide-heart-handshake",
+      "color": "#ef90b7"
+    },
+    "06 Отношения/Акира и Кроули.md": {
+      "icon": "lucide-heart-handshake",
+      "color": "#ef90b7"
+    },
+    "06 Отношения/Акира и Стеша.md": {
+      "icon": "lucide-heart-handshake",
+      "color": "#ef90b7"
+    },
+    "06 Отношения/Выбранная семья.md": {
+      "icon": "lucide-heart-handshake",
+      "color": "#ef90b7"
+    },
+    "06 Отношения/Грета и Хироки.md": {
+      "icon": "lucide-heart-handshake",
+      "color": "#ef90b7"
+    },
+    "06 Отношения/Иуда и Ева.md": {
+      "icon": "lucide-heart-handshake",
+      "color": "#ef90b7"
+    },
+    "06 Отношения/Иуда и Рейн.md": {
+      "icon": "lucide-heart-handshake",
+      "color": "#ef90b7"
+    },
+    "06 Отношения/Кровная семья и выбранная семья.md": {
+      "icon": "lucide-heart-handshake",
+      "color": "#ef90b7"
+    },
+    "06 Отношения/Кроули и студенты.md": {
+      "icon": "lucide-heart-handshake",
+      "color": "#ef90b7"
+    },
+    "06 Отношения/Лука и Рейн.md": {
+      "icon": "lucide-heart-handshake",
+      "color": "#ef90b7"
+    },
+    "06 Отношения/Святая троица.md": {
+      "icon": "lucide-heart-handshake",
+      "color": "#ef90b7"
+    },
+    "06 Отношения/Стеша и Джек.md": {
+      "icon": "lucide-heart-handshake",
+      "color": "#ef90b7"
+    },
+    "08 Темы": {
+      "icon": "lucide-lightbulb",
+      "color": "#b7c9db"
+    },
+    "08 Темы/08 Темы.md": {
+      "icon": "lucide-lightbulb",
+      "color": "#b7c9db"
+    },
+    "08 Темы/Вина и ответственность.md": {
+      "icon": "lucide-lightbulb",
+      "color": "#b7c9db"
+    },
+    "08 Темы/Знание и цена.md": {
+      "icon": "lucide-lightbulb",
+      "color": "#b7c9db"
+    },
+    "08 Темы/Музыка и творчество.md": {
+      "icon": "lucide-lightbulb",
+      "color": "#b7c9db"
+    },
+    "08 Темы/Память и утрата.md": {
+      "icon": "lucide-lightbulb",
+      "color": "#b7c9db"
+    },
+    "08 Темы/Свобода и привязанность.md": {
+      "icon": "lucide-lightbulb",
+      "color": "#b7c9db"
+    },
+    "10 Магия": {
+      "icon": "lucide-sparkles",
+      "color": "#4fc9bb"
+    },
+    "10 Магия/10 Магия.md": {
+      "icon": "lucide-sparkles",
+      "color": "#4fc9bb"
+    },
+    "10 Магия/Вода.md": {
+      "icon": "lucide-sparkles",
+      "color": "#4fc9bb"
+    },
+    "10 Магия/Водный щит Иуды.md": {
+      "icon": "lucide-sparkles",
+      "color": "#4fc9bb"
+    },
+    "10 Магия/Воздух.md": {
+      "icon": "lucide-sparkles",
+      "color": "#4fc9bb"
+    },
+    "10 Магия/Гибриды и крылья.md": {
+      "icon": "lucide-sparkles",
+      "color": "#4fc9bb"
+    },
+    "10 Магия/Земля.md": {
+      "icon": "lucide-sparkles",
+      "color": "#4fc9bb"
+    },
+    "10 Магия/Исцеление.md": {
+      "icon": "lucide-sparkles",
+      "color": "#4fc9bb"
+    },
+    "10 Магия/Огонь.md": {
+      "icon": "lucide-sparkles",
+      "color": "#4fc9bb"
+    },
+    "10 Магия/Происхождение магии.md": {
+      "icon": "lucide-sparkles",
+      "color": "#4fc9bb"
+    },
+    "10 Магия/Резонанс.md": {
+      "icon": "lucide-sparkles",
+      "color": "#4fc9bb"
+    },
+    "10 Магия/Ритуал синего пламени.md": {
+      "icon": "lucide-sparkles",
+      "color": "#4fc9bb"
+    },
+    "10 Магия/Теневая магия и некромантия.md": {
+      "icon": "lucide-sparkles",
+      "color": "#4fc9bb"
+    },
+    "10 Магия/Туман и фантомные воспоминания.md": {
+      "icon": "lucide-sparkles",
+      "color": "#4fc9bb"
+    },
+    "10 Магия/Цена и ограничения.md": {
+      "icon": "lucide-sparkles",
+      "color": "#4fc9bb"
+    },
+    "20 Бездна": {
+      "icon": "lucide-orbit",
+      "color": "#ad85f5"
+    },
+    "20 Бездна/20 Бездна.md": {
+      "icon": "lucide-orbit",
+      "color": "#ad85f5"
+    },
+    "20 Бездна/Бездна.md": {
+      "icon": "lucide-orbit",
+      "color": "#ad85f5"
+    },
+    "20 Бездна/Нерождённый.md": {
+      "icon": "lucide-orbit",
+      "color": "#ad85f5"
+    },
+    "20 Бездна/Первородная Тьма.md": {
+      "icon": "lucide-orbit",
+      "color": "#ad85f5"
+    },
+    "20 Бездна/Порог и плата.md": {
+      "icon": "lucide-orbit",
+      "color": "#ad85f5"
+    },
+    "20 Бездна/Разделение Душ.md": {
+      "icon": "lucide-orbit",
+      "color": "#ad85f5"
+    },
+    "20 Бездна/Этаж Гордыни.md": {
+      "icon": "lucide-orbit",
+      "color": "#ad85f5"
+    },
+    "20 Бездна/Этаж Зависти.md": {
+      "icon": "lucide-orbit",
+      "color": "#ad85f5"
+    },
+    "20 Бездна/Ядро и Создатель.md": {
+      "icon": "lucide-orbit",
+      "color": "#ad85f5"
+    },
+    "30 Персонажи": {
+      "icon": "lucide-users",
+      "color": "#f1a76b"
+    },
+    "30 Персонажи/30 Персонажи.md": {
+      "icon": "lucide-users",
+      "color": "#f1a76b"
+    },
+    "30 Персонажи/Адам.md": {
+      "icon": "lucide-users",
+      "color": "#f1a76b"
+    },
+    "30 Персонажи/Айрис.md": {
+      "icon": "lucide-users",
+      "color": "#f1a76b"
+    },
+    "30 Персонажи/Акира.md": {
+      "icon": "lucide-users",
+      "color": "#f1a76b"
+    },
+    "30 Персонажи/Алистер Кроули.md": {
+      "icon": "lucide-users",
+      "color": "#f1a76b"
+    },
+    "30 Персонажи/Анастейша Крипке.md": {
+      "icon": "lucide-users",
+      "color": "#f1a76b"
+    },
+    "30 Персонажи/Валун.md": {
+      "icon": "lucide-users",
+      "color": "#f1a76b"
+    },
+    "30 Персонажи/Грета.md": {
+      "icon": "lucide-users",
+      "color": "#f1a76b"
+    },
+    "30 Персонажи/Джек.md": {
+      "icon": "lucide-users",
+      "color": "#f1a76b"
+    },
+    "30 Персонажи/Ева.md": {
+      "icon": "lucide-users",
+      "color": "#f1a76b"
+    },
+    "30 Персонажи/Иисус.md": {
+      "icon": "lucide-users",
+      "color": "#f1a76b"
+    },
+    "30 Персонажи/Иуда.md": {
+      "icon": "lucide-users",
+      "color": "#f1a76b"
+    },
+    "30 Персонажи/Кайнан.md": {
+      "icon": "lucide-users",
+      "color": "#f1a76b"
+    },
+    "30 Персонажи/Лина.md": {
+      "icon": "lucide-users",
+      "color": "#f1a76b"
+    },
+    "30 Персонажи/Лука.md": {
+      "icon": "lucide-users",
+      "color": "#f1a76b"
+    },
+    "30 Персонажи/Мать Акиры.md": {
+      "icon": "lucide-users",
+      "color": "#f1a76b"
+    },
+    "30 Персонажи/Мать Иуды.md": {
+      "icon": "lucide-users",
+      "color": "#f1a76b"
+    },
+    "30 Персонажи/Рейн.md": {
+      "icon": "lucide-users",
+      "color": "#f1a76b"
+    },
+    "30 Персонажи/Сариэль Тенет.md": {
+      "icon": "lucide-users",
+      "color": "#f1a76b"
+    },
+    "30 Персонажи/Себастьян.md": {
+      "icon": "lucide-users",
+      "color": "#f1a76b"
+    },
+    "30 Персонажи/Фигура с оленьей головой.md": {
+      "icon": "lucide-users",
+      "color": "#f1a76b"
+    },
+    "30 Персонажи/Хироки.md": {
+      "icon": "lucide-users",
+      "color": "#f1a76b"
+    },
+    "30 Персонажи/Шнырь.md": {
+      "icon": "lucide-users",
+      "color": "#f1a76b"
+    },
+    "30 Персонажи/Элара.md": {
+      "icon": "lucide-users",
+      "color": "#f1a76b"
+    },
+    "32 Места": {
+      "icon": "lucide-map-pin",
+      "color": "#58afa8"
+    },
+    "32 Места/32 Места.md": {
+      "icon": "lucide-map-pin",
+      "color": "#58afa8"
+    },
+    "32 Места/Академия.md": {
+      "icon": "lucide-map-pin",
+      "color": "#58afa8"
+    },
+    "32 Места/Архив Академии.md": {
+      "icon": "lucide-map-pin",
+      "color": "#58afa8"
+    },
+    "32 Места/Аудитория 13-Б.md": {
+      "icon": "lucide-map-pin",
+      "color": "#58afa8"
+    },
+    "32 Места/Беседка.md": {
+      "icon": "lucide-map-pin",
+      "color": "#58afa8"
+    },
+    "32 Места/Водопад и пещера.md": {
+      "icon": "lucide-map-pin",
+      "color": "#58afa8"
+    },
+    "32 Места/Деревня за водопадом.md": {
+      "icon": "lucide-map-pin",
+      "color": "#58afa8"
+    },
+    "32 Места/Комната Джека.md": {
+      "icon": "lucide-map-pin",
+      "color": "#58afa8"
+    },
+    "32 Места/Комната Стеши.md": {
+      "icon": "lucide-map-pin",
+      "color": "#58afa8"
+    },
+    "32 Места/Крыша Академии.md": {
+      "icon": "lucide-map-pin",
+      "color": "#58afa8"
+    },
+    "32 Места/Лагерь племени.md": {
+      "icon": "lucide-map-pin",
+      "color": "#58afa8"
+    },
+    "32 Места/Магия Айрис.md": {
+      "icon": "lucide-map-pin",
+      "color": "#58afa8"
+    },
+    "32 Места/Музыкальный класс.md": {
+      "icon": "lucide-map-pin",
+      "color": "#58afa8"
+    },
+    "32 Места/Оксвальд.md": {
+      "icon": "lucide-map-pin",
+      "color": "#58afa8"
+    },
+    "32 Места/Сад и старый дуб.md": {
+      "icon": "lucide-map-pin",
+      "color": "#58afa8"
+    },
+    "34 Предметы": {
+      "icon": "lucide-key-round",
+      "color": "#ffcf66"
+    },
+    "34 Предметы/34 Предметы.md": {
+      "icon": "lucide-key-round",
+      "color": "#ffcf66"
+    },
+    "34 Предметы/Амулет Айрис.md": {
+      "icon": "lucide-key-round",
+      "color": "#ffcf66"
+    },
+    "34 Предметы/Вещи Джека.md": {
+      "icon": "lucide-key-round",
+      "color": "#ffcf66"
+    },
+    "34 Предметы/Дневник Кроули.md": {
+      "icon": "lucide-key-round",
+      "color": "#ffcf66"
+    },
+    "34 Предметы/Железная дверь.md": {
+      "icon": "lucide-key-round",
+      "color": "#ffcf66"
+    },
+    "34 Предметы/Карты Таро Стеши.md": {
+      "icon": "lucide-key-round",
+      "color": "#ffcf66"
+    },
+    "34 Предметы/Метка огня Стеши.md": {
+      "icon": "lucide-key-round",
+      "color": "#ffcf66"
+    },
+    "34 Предметы/Мягкий гусь.md": {
+      "icon": "lucide-key-round",
+      "color": "#ffcf66"
+    },
+    "34 Предметы/Огненное кольцо.md": {
+      "icon": "lucide-key-round",
+      "color": "#ffcf66"
+    },
+    "34 Предметы/Пенал Греты.md": {
+      "icon": "lucide-key-round",
+      "color": "#ffcf66"
+    },
+    "34 Предметы/Подвеска четырёх стихий.md": {
+      "icon": "lucide-key-round",
+      "color": "#ffcf66"
+    },
+    "34 Предметы/Сундук архива.md": {
+      "icon": "lucide-key-round",
+      "color": "#ffcf66"
+    },
+    "34 Предметы/Тетрадь Стеши.md": {
+      "icon": "lucide-key-round",
+      "color": "#ffcf66"
+    },
+    "34 Предметы/Чёрный ключ.md": {
+      "icon": "lucide-key-round",
+      "color": "#ffcf66"
+    },
+    "36 Мир и общество": {
+      "icon": "lucide-landmark",
+      "color": "#8cbd87"
+    },
+    "36 Мир и общество/36 Мир и общество.md": {
+      "icon": "lucide-landmark",
+      "color": "#8cbd87"
+    },
+    "36 Мир и общество/Академическая повседневность.md": {
+      "icon": "lucide-landmark",
+      "color": "#8cbd87"
+    },
+    "36 Мир и общество/Власть наследования.md": {
+      "icon": "lucide-landmark",
+      "color": "#8cbd87"
+    },
+    "36 Мир и общество/Осенний фестиваль.md": {
+      "icon": "lucide-landmark",
+      "color": "#8cbd87"
+    },
+    "36 Мир и общество/Племя водопада.md": {
+      "icon": "lucide-landmark",
+      "color": "#8cbd87"
+    },
+    "36 Мир и общество/Технологии и быт.md": {
+      "icon": "lucide-landmark",
+      "color": "#8cbd87"
+    },
+    "40 Сверка": {
+      "icon": "lucide-list-checks",
+      "color": "#ed8585"
+    },
+    "40 Сверка/40 Сверка.md": {
+      "icon": "lucide-list-checks",
+      "color": "#ed8585"
+    },
+    "40 Сверка/Вопросы канона.md": {
+      "icon": "lucide-list-checks",
+      "color": "#ed8585"
+    },
+    "40 Сверка/Покрытие источников.md": {
+      "icon": "lucide-list-checks",
+      "color": "#ed8585"
+    },
+    "40 Сверка/Редакторские расхождения.md": {
+      "icon": "lucide-list-checks",
+      "color": "#ed8585"
+    },
+    "40 Сверка/Хронология.md": {
+      "icon": "lucide-list-checks",
+      "color": "#ed8585"
+    },
+    "50 Книга": {
+      "icon": "lucide-notebook-pen",
+      "color": "#e9c66e"
+    },
+    "50 Книга/50 Книга.md": {
+      "icon": "lucide-notebook-pen",
+      "color": "#e9c66e"
+    },
+    "50 Книга/Глава о бездне.md": {
+      "icon": "lucide-notebook-pen",
+      "color": "#e9c66e"
+    },
+    "50 Книга/Замысел дневника.md": {
+      "icon": "lucide-notebook-pen",
+      "color": "#e9c66e"
+    },
+    "50 Книга/Знания исследователя.md": {
+      "icon": "lucide-notebook-pen",
+      "color": "#e9c66e"
+    },
+    "50 Книга/КНИГА МАГИИ.md": {
+      "icon": "lucide-notebook-pen",
+      "color": "#e9c66e"
+    },
+    "50 Книга/Люди без магии.md": {
+      "icon": "lucide-notebook-pen",
+      "color": "#e9c66e"
+    },
+    "50 Книга/План книги о магии.md": {
+      "icon": "lucide-notebook-pen",
+      "color": "#e9c66e"
+    },
+    "90 Источники": {
+      "icon": "lucide-library",
+      "color": "#929ca8"
+    },
+    "90 Источники/Glava_1.md": {
+      "icon": "lucide-library",
+      "color": "#929ca8"
+    },
+    "90 Источники/Glava_2.md": {
+      "icon": "lucide-library",
+      "color": "#929ca8"
+    },
+    "90 Источники/Glava_3_negot.md": {
+      "icon": "lucide-library",
+      "color": "#929ca8"
+    },
+    "90 Источники/Sukunosa_Reyli.md": {
+      "icon": "lucide-library",
+      "color": "#929ca8"
+    },
+    "90 Источники/Vvedenie.md": {
+      "icon": "lucide-library",
+      "color": "#929ca8"
+    },
+    "90 Источники/Справочник.md": {
+      "icon": "lucide-library",
+      "color": "#929ca8"
+    },
+    "99 Шаблоны": {
+      "icon": "lucide-files",
+      "color": "#929ca8"
+    },
+    "99 Шаблоны/Шаблон статьи.md": {
+      "icon": "lucide-files",
+      "color": "#929ca8"
+    }
+  },
+  "bookmarkIcons": {},
+  "tagIcons": {},
+  "propertyIcons": {},
+  "ribbonIcons": {},
+  "fileRules": [],
+  "folderRules": []
+}

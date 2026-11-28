@@ -1,0 +1,62 @@
+{
+  "format": "graphs-plus",
+  "version": 1,
+  "mode": "vault",
+  "options": {
+    "collapse-filter": true,
+    "search": "(path:\"50 Книга/КНИГА МАГИИ.md\" OR path:\"50 Книга/Замысел дневника.md\" OR path:\"50 Книга/Знания исследователя.md\" OR path:\"50 Книга/Люди без магии.md\" OR path:\"50 Книга/Глава о бездне.md\")",
+    "showTags": false,
+    "showAttachments": false,
+    "hideUnresolved": true,
+    "showOrphans": true,
+    "collapse-color-groups": true,
+    "colorGroups": [
+      {
+        "query": "path:\"50 Книга\"",
+        "color": {
+          "a": 1,
+          "rgb": 15716471
+        }
+      }
+    ],
+    "collapse-display": true,
+    "showArrow": false,
+    "textFadeMultiplier": -3,
+    "nodeSizeMultiplier": 1.05,
+    "lineSizeMultiplier": 0.7,
+    "collapse-forces": true,
+    "centerStrength": 0,
+    "repelStrength": 0,
+    "linkStrength": 0,
+    "linkDistance": 150,
+    "scale": 1,
+    "close": true
+  },
+  "camera": {
+    "scale": 1,
+    "x": 0,
+    "y": 0
+  },
+  "positions": {
+    "50 Книга/Глава о бездне.md": [
+      260,
+      250
+    ],
+    "50 Книга/Замысел дневника.md": [
+      -440,
+      -30
+    ],
+    "50 Книга/Знания исследователя.md": [
+      440,
+      -30
+    ],
+    "50 Книга/КНИГА МАГИИ.md": [
+      0,
+      -260
+    ],
+    "50 Книга/Люди без магии.md": [
+      -260,
+      250
+    ]
+  }
+}

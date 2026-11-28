@@ -1,0 +1,178 @@
+[
+  {
+    "id": "obsidian-git",
+    "version": "2.44.0",
+    "repo": "Vinzent03/obsidian-git",
+    "assets": [
+      {
+        "name": "main.js",
+        "url": "https://github.com/Vinzent03/obsidian-git/releases/download/2.44.0/main.js",
+        "sha256": "9551342c59faeae3b9b991227e5cbcf6c3e3bc8ddb8f6576fb54c9603af57d74"
+      },
+      {
+        "name": "manifest.json",
+        "url": "https://github.com/Vinzent03/obsidian-git/releases/download/2.44.0/manifest.json",
+        "sha256": "5e00a9693bb8d5b8d4f8f16f86192fdff82cb79f862db34615e59d1fe2bcb069"
+      },
+      {
+        "name": "styles.css",
+        "url": "https://github.com/Vinzent03/obsidian-git/releases/download/2.44.0/styles.css",
+        "sha256": "0cfd2d250ce97b289bc57cd58debceef4aaa8dd69a71ac9a6d6bf9b05362e81d"
+      }
+    ]
+  },
+  {
+    "id": "iconic",
+    "version": "1.1.11",
+    "repo": "gfxholo/iconic",
+    "assets": [
+      {
+        "name": "main.js",
+        "url": "https://github.com/gfxholo/iconic/releases/download/1.1.11/main.js",
+        "sha256": "33ad80a07b0bb1a926a77f0ae45d76ae7b797b1017a33aadbd70b9bd403d9843"
+      },
+      {
+        "name": "manifest.json",
+        "url": "https://github.com/gfxholo/iconic/releases/download/1.1.11/manifest.json",
+        "sha256": "6825fd9e13a37b650d876f9c5d5c0f19d1382f90e87f8287ac3c48128c63f556"
+      },
+      {
+        "name": "styles.css",
+        "url": "https://github.com/gfxholo/iconic/releases/download/1.1.11/styles.css",
+        "sha256": "d83afa6028ed6333ce3612547cf2086686f4a51565929cccbb0a516513a83077"
+      }
+    ]
+  },
+  {
+    "id": "graphs-plus",
+    "version": "0.1.3",
+    "repo": "jsmorabito/obsidian-graphs-plus",
+    "assets": [
+      {
+        "name": "main.js",
+        "url": "https://github.com/jsmorabito/obsidian-graphs-plus/releases/download/0.1.3/main.js",
+        "sha256": "b42cf5097c88b2cf036950f46c70570dd9b7d9243e8af04979a2f3489c7e21f3"
+      },
+      {
+        "name": "manifest.json",
+        "url": "https://github.com/jsmorabito/obsidian-graphs-plus/releases/download/0.1.3/manifest.json",
+        "sha256": "d24d700065b7d7302b12148f2025fa1ac845d74038a4d7af00afa621f638f582"
+      },
+      {
+        "name": "styles.css",
+        "url": "https://github.com/jsmorabito/obsidian-graphs-plus/releases/download/0.1.3/styles.css",
+        "sha256": "11e99b76d2605aa2073643041a1654cd6f640bf0359bd5d8813b8bb49322679e"
+      }
+    ]
+  },
+  {
+    "id": "obsidian-style-settings",
+    "version": "1.0.9",
+    "repo": "obsidian-community/obsidian-style-settings",
+    "assets": [
+      {
+        "name": "main.js",
+        "url": "https://github.com/community-archive/obsidian-style-settings/releases/download/1.0.9/main.js",
+        "sha256": "1828abaacdab4c5578b705a625c585b30512f8efad4c7cfc5a18e70cc3557468"
+      },
+      {
+        "name": "manifest.json",
+        "url": "https://github.com/community-archive/obsidian-style-settings/releases/download/1.0.9/manifest.json",
+        "sha256": "9cffdc20cf2aa1354820e0050b694b0f9b576446e3d5d44a36ae8b0187e5bfb8"
+      },
+      {
+        "name": "styles.css",
+        "url": "https://github.com/community-archive/obsidian-style-settings/releases/download/1.0.9/styles.css",
+        "sha256": "ee7937d2be50653a89ccb30ae5f0572b23507d5b7f1328d005271a363075bfd8"
+      }
+    ]
+  },
+  {
+    "id": "folder-notes",
+    "version": "1.8.26",
+    "repo": "lostpaul/obsidian-folder-notes",
+    "assets": [
+      {
+        "name": "main.js",
+        "url": "https://github.com/LostPaul/obsidian-folder-notes/releases/download/1.8.26/main.js",
+        "sha256": "83d7b91819abac39626349c1b20aef2503a7cb4339334d52115650aec011a216"
+      },
+      {
+        "name": "manifest.json",
+        "url": "https://github.com/LostPaul/obsidian-folder-notes/releases/download/1.8.26/manifest.json",
+        "sha256": "d68704cb787fb687a3d6261a77e93d39c9409ef1dab4e37bfc67a6f96b493536"
+      },
+      {
+        "name": "styles.css",
+        "url": "https://github.com/LostPaul/obsidian-folder-notes/releases/download/1.8.26/styles.css",
+        "sha256": "c736732880c7737a30f713d5496f36612a4f64cce96bab0315397ce14b975f6b"
+      }
+    ]
+  },
+  {
+    "id": "various-complements",
+    "version": "11.4.2",
+    "repo": "tadashi-aikawa/obsidian-various-complements-plugin",
+    "assets": [
+      {
+        "name": "main.js",
+        "url": "https://github.com/tadashi-aikawa/obsidian-various-complements-plugin/releases/download/11.4.2/main.js",
+        "sha256": "8de946308b375919f74006a40717f1f598c614205b93d0887362170477a22391"
+      },
+      {
+        "name": "manifest.json",
+        "url": "https://github.com/tadashi-aikawa/obsidian-various-complements-plugin/releases/download/11.4.2/manifest.json",
+        "sha256": "dcee24cdee134542ced33a9bfc493fdd5996ef2552a0c681e3f5e9994b39327c"
+      },
+      {
+        "name": "styles.css",
+        "url": "https://github.com/tadashi-aikawa/obsidian-various-complements-plugin/releases/download/11.4.2/styles.css",
+        "sha256": "b79acfb2babedd0329b569febb7d509e5b131be06c583526326275a2fe9cfc54"
+      }
+    ]
+  },
+  {
+    "id": "supercharged-links-obsidian",
+    "version": "0.14.0",
+    "repo": "mdelobelle/obsidian_supercharged_links",
+    "assets": [
+      {
+        "name": "main.js",
+        "url": "https://github.com/mdelobelle/obsidian_supercharged_links/releases/download/0.14.0/main.js",
+        "sha256": "63aed6c9daa8d9ab98d8e52018be96c10d4e5048ce09bb3b9256bd2ed5e49099"
+      },
+      {
+        "name": "manifest.json",
+        "url": "https://github.com/mdelobelle/obsidian_supercharged_links/releases/download/0.14.0/manifest.json",
+        "sha256": "b90f245181c91e87415366dc4fdc1fdd9bcf6af5d5b554d3562d40044a8459f9"
+      },
+      {
+        "name": "styles.css",
+        "url": "https://github.com/mdelobelle/obsidian_supercharged_links/releases/download/0.14.0/styles.css",
+        "sha256": "914fb03b54f4cfbc992d89ecccf883b14289384fb60d25e512a2f4243c70559d"
+      }
+    ]
+  },
+  {
+    "id": "dataview",
+    "version": "0.5.68",
+    "repo": "blacksmithgu/obsidian-dataview",
+    "assets": [
+      {
+        "name": "main.js",
+        "url": "https://github.com/blacksmithgu/obsidian-dataview/releases/download/0.5.68/main.js",
+        "sha256": "6bb1cf7010afad830e73575fca0e2bfbd3279c562e3d9d24f2d2f45161eb7d00"
+      },
+      {
+        "name": "manifest.json",
+        "url": "https://github.com/blacksmithgu/obsidian-dataview/releases/download/0.5.68/manifest.json",
+        "sha256": "9235db47112da81b85591c79ecb9ae2574e5e72207056e976472f90616286185"
+      },
+      {
+        "name": "styles.css",
+        "url": "https://github.com/blacksmithgu/obsidian-dataview/releases/download/0.5.68/styles.css",
+        "sha256": "3306dd9032e00f989ba7233a37fd255bc4d3f4340cee661762e952f3f6aa1de9"
+      }
+    ]
+  }
+]

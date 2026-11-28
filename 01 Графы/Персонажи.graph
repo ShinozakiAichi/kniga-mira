@@ -1,0 +1,81 @@
+{
+  "format": "graphs-plus",
+  "version": 1,
+  "mode": "vault",
+  "options": {
+    "collapse-filter": true,
+    "search": "(path:\"30 Персонажи/Грета.md\" OR path:\"30 Персонажи/Хироки.md\" OR path:\"30 Персонажи/Лука.md\" OR path:\"30 Персонажи/Рейн.md\" OR path:\"30 Персонажи/Джек.md\" OR path:\"30 Персонажи/Анастейша Крипке.md\" OR path:\"30 Персонажи/Акира.md\" OR path:\"30 Персонажи/Иуда.md\" OR path:\"30 Персонажи/Кайнан.md\" OR path:\"30 Персонажи/Алистер Кроули.md\")",
+    "showTags": false,
+    "showAttachments": false,
+    "hideUnresolved": true,
+    "showOrphans": true,
+    "collapse-color-groups": true,
+    "colorGroups": [
+      {
+        "query": "path:\"30 Персонажи\"",
+        "color": {
+          "a": 1,
+          "rgb": 15837819
+        }
+      }
+    ],
+    "collapse-display": true,
+    "showArrow": false,
+    "textFadeMultiplier": -3,
+    "nodeSizeMultiplier": 1.05,
+    "lineSizeMultiplier": 0.7,
+    "collapse-forces": true,
+    "centerStrength": 0,
+    "repelStrength": 0,
+    "linkStrength": 0,
+    "linkDistance": 150,
+    "close": true
+  },
+  "camera": {
+    "scale": 1,
+    "x": 0,
+    "y": 0
+  },
+  "positions": {
+    "30 Персонажи/Акира.md": [
+      277,
+      243
+    ],
+    "30 Персонажи/Алистер Кроули.md": [
+      0,
+      300
+    ],
+    "30 Персонажи/Анастейша Крипке.md": [
+      -447,
+      93
+    ],
+    "30 Персонажи/Грета.md": [
+      -277,
+      -243
+    ],
+    "30 Персонажи/Джек.md": [
+      -447,
+      -92
+    ],
+    "30 Персонажи/Иуда.md": [
+      447,
+      92
+    ],
+    "30 Персонажи/Кайнан.md": [
+      -276,
+      243
+    ],
+    "30 Персонажи/Лука.md": [
+      276,
+      -243
+    ],
+    "30 Персонажи/Рейн.md": [
+      447,
+      -93
+    ],
+    "30 Персонажи/Хироки.md": [
+      0,
+      -300
+    ]
+  }
+}

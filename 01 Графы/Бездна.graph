@@ -1,0 +1,61 @@
+{
+  "format": "graphs-plus",
+  "version": 1,
+  "mode": "vault",
+  "options": {
+    "collapse-filter": true,
+    "search": "(path:\"20 Бездна/Бездна.md\" OR path:\"20 Бездна/Разделение Душ.md\" OR path:\"20 Бездна/Этаж Зависти.md\" OR path:\"20 Бездна/Этаж Гордыни.md\" OR path:\"20 Бездна/Ядро и Создатель.md\")",
+    "showTags": false,
+    "showAttachments": false,
+    "hideUnresolved": true,
+    "showOrphans": true,
+    "collapse-color-groups": true,
+    "colorGroups": [
+      {
+        "query": "path:\"20 Бездна\"",
+        "color": {
+          "a": 1,
+          "rgb": 12031231
+        }
+      }
+    ],
+    "collapse-display": true,
+    "showArrow": false,
+    "textFadeMultiplier": -3,
+    "nodeSizeMultiplier": 1.05,
+    "lineSizeMultiplier": 0.7,
+    "collapse-forces": true,
+    "centerStrength": 0,
+    "repelStrength": 0,
+    "linkStrength": 0,
+    "linkDistance": 150,
+    "close": true
+  },
+  "camera": {
+    "scale": 1,
+    "x": 0,
+    "y": 0
+  },
+  "positions": {
+    "20 Бездна/Бездна.md": [
+      0,
+      -260
+    ],
+    "20 Бездна/Разделение Душ.md": [
+      -440,
+      0
+    ],
+    "20 Бездна/Этаж Гордыни.md": [
+      150,
+      220
+    ],
+    "20 Бездна/Этаж Зависти.md": [
+      -150,
+      220
+    ],
+    "20 Бездна/Ядро и Создатель.md": [
+      440,
+      0
+    ]
+  }
+}

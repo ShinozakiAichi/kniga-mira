@@ -1,0 +1,37 @@
+# Local build material, backups, deleted notes and credentials
+.build/
+.trash/
+.reader-backups/
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.pem
+*.key
+
+# Share only reviewed Obsidian configuration, never local sessions or credentials
+.obsidian/*
+!.obsidian/app.json
+!.obsidian/appearance.json
+!.obsidian/core-plugins.json
+!.obsidian/community-plugins.json
+!.obsidian/snippets/
+!.obsidian/plugins/
+.obsidian/plugins/*
+!.obsidian/plugins/dataview/
+!.obsidian/plugins/folder-notes/
+!.obsidian/plugins/iconic/
+!.obsidian/plugins/supercharged-links-obsidian/
+!.obsidian/plugins/obsidian-style-settings/
+.obsidian/plugins/*/*
+!.obsidian/plugins/dataview/data.json
+!.obsidian/plugins/folder-notes/data.json
+!.obsidian/plugins/iconic/data.json
+!.obsidian/plugins/supercharged-links-obsidian/data.json
+!.obsidian/plugins/obsidian-style-settings/data.json
+
+# Git plugin mode and authentication stay local to each computer.
+# Plugin code is downloaded from pinned official releases by sync/Setup-Reader.ps1.

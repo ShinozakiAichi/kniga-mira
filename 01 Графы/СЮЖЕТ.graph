@@ -1,0 +1,77 @@
+{
+  "format": "graphs-plus",
+  "version": 1,
+  "mode": "vault",
+  "options": {
+    "collapse-filter": true,
+    "search": "(path:\"04 События/Первый поход к водопаду.md\" OR path:\"04 События/Гибель Джека.md\" OR path:\"04 События/Поход Стеши и Кроули.md\" OR path:\"04 События/Гибель Греты и Хироки.md\" OR path:\"04 События/Третья экспедиция и гибель Рейна.md\" OR path:\"04 События/Казнь Стеши и гибель Луки.md\" OR path:\"04 События/Побег из плена.md\" OR path:\"04 События/Гибель Акиры и Иуды.md\" OR path:\"04 События/Поход Кроули.md\")",
+    "showTags": false,
+    "showAttachments": false,
+    "hideUnresolved": true,
+    "showOrphans": true,
+    "collapse-color-groups": true,
+    "colorGroups": [
+      {
+        "query": "path:\"04 События\"",
+        "color": {
+          "a": 1,
+          "rgb": 15908208
+        }
+      }
+    ],
+    "collapse-display": true,
+    "showArrow": true,
+    "textFadeMultiplier": -3,
+    "nodeSizeMultiplier": 1.05,
+    "lineSizeMultiplier": 0.7,
+    "collapse-forces": true,
+    "centerStrength": 0,
+    "repelStrength": 0,
+    "linkStrength": 0,
+    "linkDistance": 150,
+    "close": true
+  },
+  "camera": {
+    "scale": 1,
+    "x": 0,
+    "y": 0
+  },
+  "positions": {
+    "04 События/Гибель Акиры и Иуды.md": [
+      0,
+      270
+    ],
+    "04 События/Гибель Греты и Хироки.md": [
+      470,
+      0
+    ],
+    "04 События/Гибель Джека.md": [
+      0,
+      -270
+    ],
+    "04 События/Казнь Стеши и гибель Луки.md": [
+      -470,
+      0
+    ],
+    "04 События/Первый поход к водопаду.md": [
+      -470,
+      -270
+    ],
+    "04 События/Побег из плена.md": [
+      -470,
+      270
+    ],
+    "04 События/Поход Кроули.md": [
+      470,
+      270
+    ],
+    "04 События/Поход Стеши и Кроули.md": [
+      470,
+      -270
+    ],
+    "04 События/Третья экспедиция и гибель Рейна.md": [
+      0,
+      0
+    ]
+  }
+}

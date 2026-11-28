@@ -1,0 +1,18 @@
+{
+  "targetAttributes": [
+    "type",
+    "project",
+    "status"
+  ],
+  "targetTags": true,
+  "getFromInlineField": false,
+  "activateSnippet": false,
+  "enableEditor": true,
+  "enableTabHeader": true,
+  "enableFileList": true,
+  "enableBacklinks": true,
+  "enableQuickSwitcher": true,
+  "enableSuggestor": true,
+  "enableBases": true,
+  "selectors": []
+}
