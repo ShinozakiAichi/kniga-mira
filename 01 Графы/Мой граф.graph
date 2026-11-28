@@ -1,1 +1,60 @@
-{"format":"graphs-plus","mode":"vault","options":{"centerStrength":0,"colorGroups":[{"color":{"a":1,"rgb":15716471},"query":"path:\"50 Книга\""},{"color":{"a":1,"rgb":11451860},"query":"path:\"00 Навигация\""}],"hideUnresolved":true,"lineSizeMultiplier":0.7,"linkDistance":150,"linkStrength":0,"nodeSizeMultiplier":1.05,"repelStrength":0,"search":"(path:\"00 Навигация/Начать здесь.md\" OR path:\"00 Навигация/КНИГА АВТОРА.md\" OR path:\"50 Книга/КНИГА МАГИИ.md\")","showArrow":false,"showAttachments":false,"showOrphans":true,"showTags":false,"textFadeMultiplier":-3},"positions":{"00 Навигация/КНИГА АВТОРА.md":[-350,160],"00 Навигация/Начать здесь.md":[0,-200],"50 Книга/КНИГА МАГИИ.md":[350,160]},"version":1}
+{
+  "format": "graphs-plus",
+  "version": 1,
+  "mode": "vault",
+  "options": {
+    "collapse-filter": true,
+    "search": "(path:\"00 Навигация/Начать здесь.md\" OR path:\"00 Навигация/КНИГА АВТОРА.md\" OR path:\"50 Книга/КНИГА МАГИИ.md\")",
+    "showTags": false,
+    "showAttachments": false,
+    "hideUnresolved": true,
+    "showOrphans": true,
+    "collapse-color-groups": true,
+    "colorGroups": [
+      {
+        "query": "path:\"50 Книга\"",
+        "color": {
+          "a": 1,
+          "rgb": 15716471
+        }
+      },
+      {
+        "query": "path:\"00 Навигация\"",
+        "color": {
+          "a": 1,
+          "rgb": 11451860
+        }
+      }
+    ],
+    "collapse-display": true,
+    "showArrow": false,
+    "textFadeMultiplier": -3,
+    "nodeSizeMultiplier": 1.05,
+    "lineSizeMultiplier": 0.7,
+    "collapse-forces": true,
+    "centerStrength": 0,
+    "repelStrength": 0,
+    "linkStrength": 0,
+    "linkDistance": 150,
+    "close": false
+  },
+  "camera": {
+    "scale": 0.9171428571428571,
+    "x": 0,
+    "y": -20
+  },
+  "positions": {
+    "00 Навигация/КНИГА АВТОРА.md": [
+      -350,
+      160
+    ],
+    "00 Навигация/Начать здесь.md": [
+      0,
+      -200
+    ],
+    "50 Книга/КНИГА МАГИИ.md": [
+      350,
+      160
+    ]
+  }
+}
