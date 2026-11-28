@@ -769,6 +769,10 @@
       "icon": "lucide-notebook-pen",
       "color": "#e9c66e"
     },
+    "50 Книга/Предисловие автора.md": {
+      "icon": "lucide-notebook-pen",
+      "color": "orange"
+    },
     "90 Источники": {
       "icon": "lucide-library",
       "color": "#929ca8"
