@@ -1,5 +1,6 @@
 ﻿param([string]$ParentFolder = $env:BOOK_SETUP_PARENT, [switch]$LibraryOnly)
 $ErrorActionPreference = 'Stop'
+$ProgressPreference = 'SilentlyContinue'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 $script:BookRemote = 'https://github.com/ShinozakiAichi/kniga-mira.git'
 function Find-BookGit {
