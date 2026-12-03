@@ -1,1 +1,73 @@
-{"format":"graphs-plus","mode":"vault","options":{"centerStrength":0,"colorGroups":[{"color":{"a":1,"rgb":9551082},"query":"path:\"03 Карты\""}],"hideUnresolved":true,"lineSizeMultiplier":0.7,"linkDistance":150,"linkStrength":0,"nodeSizeMultiplier":1.05,"repelStrength":0,"search":"(path:\"03 Карты/Мир романа.md\" OR path:\"03 Карты/Герои и связи.md\" OR path:\"03 Карты/Ход истории.md\" OR path:\"03 Карты/География мира.md\" OR path:\"03 Карты/Правила дара.md\" OR path:\"03 Карты/Тайны Бездны.md\" OR path:\"03 Карты/Общество и быт.md\" OR path:\"03 Карты/Вещи и артефакты.md\")","showArrow":true,"showAttachments":false,"showOrphans":true,"showTags":false,"textFadeMultiplier":-3},"positions":{"03 Карты/Вещи и артефакты.md":[280,270],"03 Карты/География мира.md":[440,-230],"03 Карты/Герои и связи.md":[-440,-230],"03 Карты/Мир романа.md":[0,0],"03 Карты/Общество и быт.md":[-280,270],"03 Карты/Правила дара.md":[-440,50],"03 Карты/Тайны Бездны.md":[440,50],"03 Карты/Ход истории.md":[0,-270]},"version":1}
+{
+  "format": "graphs-plus",
+  "version": 1,
+  "mode": "vault",
+  "options": {
+    "collapse-filter": true,
+    "search": "(path:\"03 Карты/Мир романа.md\" OR path:\"03 Карты/Герои и связи.md\" OR path:\"03 Карты/Ход истории.md\" OR path:\"03 Карты/География мира.md\" OR path:\"03 Карты/Правила дара.md\" OR path:\"03 Карты/Тайны Бездны.md\" OR path:\"03 Карты/Общество и быт.md\" OR path:\"03 Карты/Вещи и артефакты.md\")",
+    "showTags": false,
+    "showAttachments": false,
+    "hideUnresolved": true,
+    "showOrphans": true,
+    "collapse-color-groups": true,
+    "colorGroups": [
+      {
+        "query": "path:\"03 Карты\"",
+        "color": {
+          "a": 1,
+          "rgb": 9551082
+        }
+      }
+    ],
+    "collapse-display": true,
+    "showArrow": true,
+    "textFadeMultiplier": -3,
+    "nodeSizeMultiplier": 1.05,
+    "lineSizeMultiplier": 0.7,
+    "collapse-forces": true,
+    "centerStrength": 0,
+    "repelStrength": 0,
+    "linkStrength": 0,
+    "linkDistance": 150,
+    "close": false
+  },
+  "camera": {
+    "scale": 0.8008367822928862,
+    "x": 0,
+    "y": 0
+  },
+  "positions": {
+    "03 Карты/Вещи и артефакты.md": [
+      280,
+      270
+    ],
+    "03 Карты/География мира.md": [
+      440,
+      -230
+    ],
+    "03 Карты/Герои и связи.md": [
+      -440,
+      -230
+    ],
+    "03 Карты/Мир романа.md": [
+      0,
+      0
+    ],
+    "03 Карты/Общество и быт.md": [
+      -280,
+      270
+    ],
+    "03 Карты/Правила дара.md": [
+      -440,
+      50
+    ],
+    "03 Карты/Тайны Бездны.md": [
+      440,
+      50
+    ],
+    "03 Карты/Ход истории.md": [
+      0,
+      -270
+    ]
+  }
+}
