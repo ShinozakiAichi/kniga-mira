@@ -1,1 +1,66 @@
-{"format":"graphs-plus","mode":"vault","options":{"centerStrength":0,"colorGroups":[{"color":{"a":1,"rgb":9551082},"query":"path:\"03 Карты\""}],"hideUnresolved":true,"lineSizeMultiplier":0.7,"linkDistance":150,"linkStrength":0,"nodeSizeMultiplier":1.05,"repelStrength":0,"search":"(path:\"03 Карты/Прибытие и сближение.md\" OR path:\"03 Карты/Первый поход и утрата.md\" OR path:\"03 Карты/Поиски и распад компании.md\" OR path:\"03 Карты/Передышка перед пленом.md\" OR path:\"03 Карты/Финал академической истории.md\" OR path:\"03 Карты/Продолжение в Бездне.md\")","showArrow":true,"showAttachments":false,"showOrphans":true,"showTags":false,"textFadeMultiplier":-3},"positions":{"03 Карты/Первый поход и утрата.md":[0,-180],"03 Карты/Передышка перед пленом.md":[440,180],"03 Карты/Поиски и распад компании.md":[440,-180],"03 Карты/Прибытие и сближение.md":[-440,-180],"03 Карты/Продолжение в Бездне.md":[-440,180],"03 Карты/Финал академической истории.md":[0,180]},"version":1}
+{
+  "format": "graphs-plus",
+  "version": 1,
+  "mode": "vault",
+  "options": {
+    "collapse-filter": true,
+    "search": "(path:\"03 Карты/Прибытие и сближение.md\" OR path:\"03 Карты/Первый поход и утрата.md\" OR path:\"03 Карты/Поиски и распад компании.md\" OR path:\"03 Карты/Передышка перед пленом.md\" OR path:\"03 Карты/Финал академической истории.md\" OR path:\"03 Карты/Продолжение в Бездне.md\")",
+    "showTags": false,
+    "showAttachments": false,
+    "hideUnresolved": true,
+    "showOrphans": true,
+    "collapse-color-groups": true,
+    "colorGroups": [
+      {
+        "query": "path:\"03 Карты\"",
+        "color": {
+          "a": 1,
+          "rgb": 9551082
+        }
+      }
+    ],
+    "collapse-display": true,
+    "showArrow": true,
+    "textFadeMultiplier": -3,
+    "nodeSizeMultiplier": 1.05,
+    "lineSizeMultiplier": 0.7,
+    "collapse-forces": true,
+    "centerStrength": 0,
+    "repelStrength": 0,
+    "linkStrength": 0,
+    "linkDistance": 150,
+    "scale": 0.8008367822928862,
+    "close": false
+  },
+  "camera": {
+    "scale": 0.4321452201885036,
+    "x": -1.4,
+    "y": -9.3
+  },
+  "positions": {
+    "03 Карты/Первый поход и утрата.md": [
+      0,
+      -180
+    ],
+    "03 Карты/Передышка перед пленом.md": [
+      440,
+      180
+    ],
+    "03 Карты/Поиски и распад компании.md": [
+      440,
+      -180
+    ],
+    "03 Карты/Прибытие и сближение.md": [
+      -440,
+      -180
+    ],
+    "03 Карты/Продолжение в Бездне.md": [
+      -440,
+      180
+    ],
+    "03 Карты/Финал академической истории.md": [
+      0,
+      180
+    ]
+  }
+}
